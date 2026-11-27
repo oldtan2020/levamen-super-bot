@@ -20,9 +20,9 @@ Every installer is in [Releases](https://github.com/oldtan2020/levamen-super-bot
 
 | Platform | Installer |
 | --- | --- |
-| macOS | `Levamen-*.dmg` or `Levamen-*.zip` |
-| Windows | `Levamen*.exe` |
-| Linux | `Levamen-*.AppImage` |
+| macOS (Apple Silicon) | `Levamen-*.dmg` or `Levamen-*.zip` |
+| Windows (x64) | `Levamen*.exe` |
+| Linux (x64) | `Levamen-*.AppImage` |
 
 Each release includes `SHA256SUMS.txt`.
 
